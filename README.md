@@ -16,4 +16,4 @@ At RakTech I'm a Product Lead, coordinating the designers and keeping the design
 
 ### Find me
 
-[Portfolio](https://eman-salem.vercel.app/) · [Behance](https://www.behance.net/emansalem20) · [LinkedIn](https://www.linkedin.com/in/eman-salem-9794b5295)
+[Portfolio](https://eman-salem.vercel.app/) · [Behance](https://www.behance.net/emansalem20) · [LinkedIn](https://www.linkedin.com/in/eman-salem-design/)
